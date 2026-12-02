@@ -325,7 +325,7 @@ function set_custom_density() {
 }
 
 for (const element of document.querySelectorAll(".density_select_container")) {
-    element.addEventListener("change", () => {
+    element.addEventListener("input", () => {
         update_density_input();
     });
 }
@@ -334,16 +334,16 @@ document.querySelector("#density_selection").addEventListener("input", () => {
     set_custom_density();
 });
 
-document.querySelector("#shape_select").addEventListener("change", () => {
+document.querySelector("#shape_select").addEventListener("input", () => {
     show_active_shape_dimensions_select();
 });
 
-document.querySelector("#material_type_select").addEventListener("change", () => {
+document.querySelector("#material_type_select").addEventListener("input", () => {
     show_active_material_type_select();
     update_density_input();
 });
 
-document.querySelector("#density_unit_select").addEventListener("change", () => {
+document.querySelector("#density_unit_select").addEventListener("input", () => {
     let previous_material = "";
     for (const element of document.querySelectorAll(".density_select_container")) {
         if (!element.hidden) {
