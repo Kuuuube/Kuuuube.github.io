@@ -375,5 +375,6 @@ for (const element of document.querySelectorAll(".updateMassOnChange")) {
 }
 
 show_active_shape_dimensions_select();
+show_active_material_type_select();
 calculate_mass();
 populate_material_list();
