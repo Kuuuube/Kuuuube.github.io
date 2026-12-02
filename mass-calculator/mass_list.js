@@ -166,6 +166,21 @@ const steels_mass_list = [
     {material: "W1", mean_density: 7840},
 ];
 
+const brass_mass_list = [
+    {material: "C230", mean_density: 8750},
+    {material: "C260", mean_density: 8530},
+    {material: "C268", mean_density: 8470},
+    {material: "C270", mean_density: 8470},
+    {material: "C280", mean_density: 8390},
+    {material: "C330", mean_density: 8500},
+    {material: "C353", mean_density: 8470},
+    {material: "C360", mean_density: 8500},
+    {material: "C385", mean_density: 8470},
+    {material: "C443", mean_density: 8530},
+    {material: "C464", mean_density: 8410},
+    {material: "C836", mean_density: 8750},
+];
+
 const tungsten_alloys_mass_list = [
     {material: "Tungsten Carbide", mean_density: 15600},
 ];
