@@ -294,11 +294,14 @@ function populate_material_list() {
     const steels_density_select = document.querySelector("#steels_density_select");
     populate_materials_select(steels_density_select, steels_mass_list);
 
-    const brass_density_select = document.querySelector("#brass_density_select");
-    populate_materials_select(brass_density_select, brass_mass_list);
+    const aluminum_density_select = document.querySelector("#aluminum_density_select");
+    populate_materials_select(aluminum_density_select, aluminum_alloys_mass_list);
 
     const tungsten_alloys_density_select = document.querySelector("#tungsten_alloys_density_select");
     populate_materials_select(tungsten_alloys_density_select, tungsten_alloys_mass_list)
+
+    const brass_density_select = document.querySelector("#brass_density_select");
+    populate_materials_select(brass_density_select, brass_mass_list);
 
     const human_density_select = document.querySelector("#human_density_select");
     populate_materials_select(human_density_select, human_mass_list);
