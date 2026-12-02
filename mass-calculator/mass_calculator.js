@@ -334,11 +334,11 @@ document.querySelector("#density_selection").addEventListener("input", () => {
     set_custom_density();
 });
 
-document.querySelector("#shape_select").addEventListener("change", (e) => {
+document.querySelector("#shape_select").addEventListener("change", () => {
     show_active_shape_dimensions_select();
 });
 
-document.querySelector("#material_type_select").addEventListener("change", (e) => {
+document.querySelector("#material_type_select").addEventListener("change", () => {
     show_active_material_type_select();
     update_density_input();
 });
